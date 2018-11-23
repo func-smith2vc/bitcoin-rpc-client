@@ -28,13 +28,13 @@ import java.util.Map;
  */
 abstract class ListMapWrapper<X> extends AbstractList<X> {
 
-    public final List<Map> list;
+    public final List<Map<String, ?>> list;
     
-    public ListMapWrapper(List<Map> list) {
+    public ListMapWrapper(List<Map<String, ?>> list) {
         this.list = list;
     }
 
-    protected abstract X wrap(Map m);
+    protected abstract X wrap(Map<String, ?> m);
 
     @Override
     public X get(int index) {
